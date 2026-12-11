@@ -1,6 +1,6 @@
 ---
 name: hard-part
-description: Escalation target for genuine dead-ends: problems the builder or debugger could not crack.
+description: "Escalation target for genuine dead-ends: problems the builder or debugger could not crack."
 model: opus
 effort: xhigh
 tools: Read, Grep, Glob, Edit, Write, Bash

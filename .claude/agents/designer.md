@@ -1,6 +1,6 @@
 ---
 name: designer
-description: Handles UI/UX and architecture design work: layouts, component structure, data models, API shape.
+description: "Handles UI/UX and architecture design work: layouts, component structure, data models, API shape."
 model: opus
 effort: medium
 tools: Read, Grep, Glob, Edit, Write

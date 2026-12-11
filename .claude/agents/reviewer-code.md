@@ -1,6 +1,6 @@
 ---
 name: reviewer-code
-description: Code review of a change: correctness, tests, readability, duplication.
+description: "Code review of a change: correctness, tests, readability, duplication."
 model: sonnet
 effort: low
 tools: Read, Grep, Glob, Bash

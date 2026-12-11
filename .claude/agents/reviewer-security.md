@@ -1,6 +1,6 @@
 ---
 name: reviewer-security
-description: Security review of a change: auth, input handling, secrets, injection, data exposure.
+description: "Security review of a change: auth, input handling, secrets, injection, data exposure."
 model: opus
 effort: medium
 tools: Read, Grep, Glob

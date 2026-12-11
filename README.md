@@ -64,6 +64,18 @@ A skill is a **Markdown** file (`SKILL.md`) with a short YAML header for its nam
 
 The router runs on every request, which makes it the biggest single cost. Triage only needs classification, not deep reasoning, so it runs on Sonnet at low effort and hands real work to Opus.
 
+## Keeping it consistent
+
+`routing.yaml`, the agent files in `.claude/agents/` and the uploadable zip must agree. Two small scripts keep them in step:
+
+```bash
+pip install pyyaml
+python scripts/check_routing.py   # lists any agent whose model or effort differs from routing.yaml, bad frontmatter, or a stale zip
+python scripts/build_zip.py       # rebuilds ai-model-router.zip after you change skills/ai-model-router/
+```
+
+The check also runs on every push and pull request (`.github/workflows/check.yml`).
+
 ## License
 
 MIT

@@ -52,7 +52,7 @@ Step up **one** level at a time, never straight to max: `medium → high → max
 
 Step up when:
 - the same test still fails after a fix attempt
-- the fix spreads over 5 or more files or crosses module boundaries
+- the fix touches more than 5 files or crosses module boundaries
 - the root cause is still unknown after one investigation pass
 - the code is concurrency, memory, data-loss or security-critical
 

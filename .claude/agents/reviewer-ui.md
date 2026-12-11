@@ -1,6 +1,6 @@
 ---
 name: reviewer-ui
-description: UI design review of a change: consistency with existing styles, spacing, tokens, responsive behaviour.
+description: "UI design review of a change: consistency with existing styles, spacing, tokens, responsive behaviour."
 model: sonnet
 effort: low
 tools: Read, Grep, Glob

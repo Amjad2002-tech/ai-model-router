@@ -1,6 +1,6 @@
 ---
 name: reviewer-ux
-description: UX review of a change: flows, empty/error states, copy, accessibility basics.
+description: "UX review of a change: flows, empty/error states, copy, accessibility basics."
 model: sonnet
 effort: low
 tools: Read, Grep, Glob
